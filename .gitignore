@@ -1,3 +1,10 @@
+# Bloqueia todo o conteúdo de data/ por padrão
+data/*
+
+# Libera apenas a documentação e a pasta de dados públicos
+!data/README.md
+!data/public/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
