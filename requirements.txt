@@ -1,0 +1,20 @@
+# Python 3.13.5 (Anaconda 2025.06)
+
+# Manipulação e análise de dados
+numpy==2.1.3
+pandas==2.2.3
+openpyxl==3.1.5        # leitura dos arquivos .xlsx com pandas.read_excel
+
+# Visualização
+matplotlib==3.10.0
+seaborn==0.13.2
+
+# Aprendizado de máquina
+scikit-learn==1.6.1
+
+# Ambiente Jupyter
+ipython==8.30.0
+ipykernel==6.29.5
+jupyterlab==4.3.4
+notebook==7.3.2
+watermark==2.6.0
